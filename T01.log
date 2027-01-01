@@ -1,0 +1,4 @@
+command: python scripts/build_register.py input/practice-data.csv output/asset_register.csv
+exit code: 0
+output: OK: read 24 records, wrote 3 assets
+output file exists: True

@@ -1,0 +1,4 @@
+command: python scripts/build_register.py tests/synthetic_missing_asset.csv output/T02_should_not_exist.csv
+exit code: 1
+output: REJECTED: line 2: missing or extra values ['asset']
+output file exists: False

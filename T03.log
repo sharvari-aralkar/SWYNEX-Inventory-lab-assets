@@ -1,0 +1,4 @@
+command: python scripts/build_register.py tests/synthetic_bad_severity.csv output/T03_should_not_exist.csv
+exit code: 1
+output: REJECTED: line 2: bad severity 'critical'
+output file exists: False

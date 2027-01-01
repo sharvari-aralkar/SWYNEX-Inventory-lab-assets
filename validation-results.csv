@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted; 24 records become 3 assets,"OK: read 24 records, wrote 3 assets",PASS,evidence/T01.log
+T02,Missing or empty input,Rejected; blank asset reported; no output,REJECTED: line 2: missing or extra values ['asset'],PASS,evidence/T02.log
+T03,Constraint violation,Rejected; invalid severity reported; no output,REJECTED: line 2: bad severity 'critical',PASS,evidence/T03.log
